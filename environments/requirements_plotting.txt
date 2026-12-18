@@ -1,0 +1,7 @@
+# Tables and figures (scripts/decoding/02-03, scripts/morphospace/03-04). Tested with Python 3.12 and these versions.
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+matplotlib==3.11.2
+adjustText==1.4.0
+fonttools==4.69.1

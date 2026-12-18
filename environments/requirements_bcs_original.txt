@@ -1,0 +1,16 @@
+# Original software for the published brain-cognition morphospace model (vale-pak/BCS README):
+# Python 3.8, umap-learn 0.5.1, numba 0.53.1. Other pins are period-matched versions compatible with these
+# (numba 0.53 supports NumPy <= 1.20). Used by scripts/morphospace/01-03.
+# Apple-silicon Macs: use an x86_64 Python 3.8 (runs under Rosetta), e.g. with uv:
+#   uv python install cpython-3.8-macos-x86_64
+#   uv venv --python cpython-3.8-macos-x86_64 .venv-bcs
+#   uv pip install --python .venv-bcs -r environments/requirements_bcs_original.txt
+umap-learn==0.5.1
+numba==0.53.1
+llvmlite==0.36.0
+numpy==1.20.3
+scipy==1.6.3
+scikit-learn==0.24.2
+pynndescent==0.5.2
+pandas==1.2.5
+nibabel==3.2.1

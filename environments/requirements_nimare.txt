@@ -1,0 +1,3 @@
+# Functional decoding (scripts/decoding/00-01). NiMARE 0.5.5 as in the paper; its other dependencies
+# (nilearn, nibabel, numpy, pandas, ...) are installed with it. Python 3.10 recommended.
+nimare==0.5.5
