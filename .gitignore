@@ -1,0 +1,9 @@
+# inputs and outputs are not versioned (see data/README.md)
+data/*
+!data/README.md
+results/
+# environments and caches
+.venv*/
+__pycache__/
+*.pyc
+.DS_Store
